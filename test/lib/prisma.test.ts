@@ -57,4 +57,8 @@ describe('prisma 클라이언트 DB 접속 설정', () => {
       database: 'railway',
     });
   });
+
+  it('MySQL 재시작 직후 caching_sha2 인증을 위해 공개키 조회를 허용한다', () => {
+    expect(loadAdapterOptions()).toMatchObject({ allowPublicKeyRetrieval: true });
+  });
 });

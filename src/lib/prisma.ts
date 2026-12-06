@@ -16,6 +16,9 @@ export const prisma =
       password: process.env.DB_PASSWORD,
       database: process.env.DB_NAME,
       connectionLimit: 20,
+      // MySQL 8+ caching_sha2_password: TLS 없이 접속하므로, 서버 재시작으로 인증 캐시가
+      // 비면 첫 접속은 RSA 공개키가 필요하다. 없으면 ER_CANNOT_RETRIEVE_RSA_KEY가 pool timeout으로 가려진다.
+      allowPublicKeyRetrieval: true,
     }),
     log: ['error'],
   });
