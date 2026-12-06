@@ -12,6 +12,7 @@ const buildPrismaClient = () => {
       password: DB_PASSWORD,
       database: DB_NAME,
       connectionLimit: 5,
+      allowPublicKeyRetrieval: true,
     };
 
     const port = Number(DB_PORT);
