@@ -4,7 +4,7 @@
 <div align="center">
 
 [BackLog](https://github.com/orgs/boostcampwm2025/projects/257) | [피그마](https://www.figma.com/design/hFx7ysCIjz5cXFpHTK24kA/Web09?node-id=0-1&t=h7DOJVONEL17ZzYn-1)
-| [위키](https://github.com/boostcampwm2025/web09-dopamine/wiki)
+| [위키](https://github.com/seongwon030/murphy/wiki)
 
 <br />
 

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 프로젝트 개요
 
-Murphy(web09-dopamine): 팀의 아이디어 발산(브레인스토밍) → AI 카테고리화 → 투표 → 의사결정을 지원하는 협업 서비스. Next.js 16 App Router 기반 풀스택 단일 앱 (React 19, TypeScript, Emotion, TanStack Query, Zustand, Prisma + MySQL, Redis, SSE 실시간 동기화).
+Murphy(web09-dopamine): 팀의 아이디어 발산(브레인스토밍) → AI 카테고리화 → 투표 → 의사결정을 지원하는 협업 서비스. Next.js 16 App Router 기반 풀스택 단일 앱 (React 19, TypeScript, Emotion, TanStack Query, Zustand, Prisma + MySQL, SSE 실시간 동기화).
 
 ## 자주 쓰는 명령어
 
@@ -14,7 +14,7 @@ yarn build                # 프로덕션 빌드 (CI에서 검증하는 유일한
 yarn lint                 # ESLint
 yarn format               # Prettier (import 정렬 포함)
 
-# 로컬 인프라 (Docker 필요: MySQL + Redis)
+# 로컬 인프라 (Docker 필요: MySQL)
 yarn docker:up
 yarn db:update            # prisma generate + migrate dev (스키마 변경 후 필수)
 
@@ -30,7 +30,7 @@ yarn test:e2e
 yarn test:e2e:ui
 ```
 
-- 환경 변수는 `env.example` 참고 (`CLOVA_API_KEY`, OAuth 키, DB/Redis 접속 정보).
+- 환경 변수는 `env.example` 참고 (`CLOVA_API_KEY`, OAuth 키, DB 접속 정보).
 - 기본 브랜치는 `dev`. PR은 `dev`로 보낸다.
 
 ## 아키텍처

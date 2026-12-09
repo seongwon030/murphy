@@ -33,10 +33,10 @@
 
 `test/integration/*`는 실제 DB에 연결(`prisma.$queryRaw`, `$disconnect`)되어 이번 유닛 게이트에서 제외했다. CI에 넣으려면:
 
-- GitHub Actions `services`로 MySQL 컨테이너 기동 (Redis도 필요 시)
+- GitHub Actions `services`로 MySQL 컨테이너 기동
 - `DATABASE_URL` 등 환경변수 주입
 - `prisma migrate deploy`로 스키마 적용 후 통합 테스트 실행
 
 ## 3. E2E (Playwright) CI
 
-가장 무겁다. 빌드 + MySQL + Redis + 로그인 셋업(`e2e/global-setup.ts`)이 모두 필요하다. 통합 테스트 CI가 안정화된 뒤 별도 워크플로우로 분리하는 것을 권장.
+가장 무겁다. 빌드 + MySQL + 로그인 셋업(`e2e/global-setup.ts`)이 모두 필요하다. 통합 테스트 CI가 안정화된 뒤 별도 워크플로우로 분리하는 것을 권장.
